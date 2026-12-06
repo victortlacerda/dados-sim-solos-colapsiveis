@@ -47,7 +47,7 @@ erros de e0, atrito lateral, deflexão do equipamento, saturação incompleta e 
 | `resultados/` | resumo das análises, calibração e tabelas pequenas (cópia de `saida/`) |
 | `figuras/` | figuras do artigo |
 | `testes/` | verificações físicas |
-| `referencias/, docs/` | referências ABNT; manual técnico anterior e regras COBRAMSEG |
+| `referencias/, docs/` | referências ABNT; manual técnico anterior |
 | `*.bat` | atalhos Windows |
 
 ## Relação com outros repositórios
@@ -57,11 +57,9 @@ erros de e0, atrito lateral, deflexão do equipamento, saturação incompleta e 
 
 ---
 
-# Rascunho do artigo — formato COBRAMSEG 2026
+# Rascunho do artigo
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Solos não saturados e solos tropicais / ensaios de laboratório
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** Quanto o ensaio edométrico erra o potencial de colapso? Um banco sintético calibrado com solos colapsíveis brasileiros
 
@@ -71,7 +69,7 @@ erros de e0, atrito lateral, deflexão do equipamento, saturação incompleta e 
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] O potencial de colapso é medido em ensaios edométricos simples ou duplos, sujeitos a erros de moldagem,
 saturação e equipamento. Para quantificar esses erros, foi gerado um banco de 5000 amostras sintéticas de solos
@@ -132,7 +130,7 @@ Gibbs 74 % × gradient boosting 91 %; nenhum substitui o edométrico]
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|
