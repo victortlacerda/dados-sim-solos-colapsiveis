@@ -1,0 +1,8 @@
+fonte;local;uf;condicao;sucao_kPa;sig_esc_kPa;Sr_pct;e0;obs
+SIL2006;Brasília;DF;natural (Sr ≈ 37,6%);;160,0;37,64;1,67;Tab. 4.8, σ'pa do duplo natural
+SIL2006;Brasília;DF;inundado com água;0,0;33,0;100,0;1,61;Tab. 4.8
+CAS2016;Bauru (1,5 m);SP;sucção controlada;0,0;40,0;;0,757;Tab. 5, amostra indeformada (Fagundes, 2014)
+CAS2016;Bauru (1,5 m);SP;sucção controlada;50,0;100,0;;0,757;Tab. 5, amostra indeformada (Fagundes, 2014)
+CAS2016;Bauru (1,5 m);SP;sucção controlada;100,0;130,0;;0,757;Tab. 5, amostra indeformada (Fagundes, 2014)
+CAS2016;Bauru (1,5 m);SP;sucção controlada;200,0;170,0;;0,757;Tab. 5, amostra indeformada (Fagundes, 2014)
+CAS2016;Bauru (1,5 m);SP;sucção controlada;400,0;175,0;;0,757;Tab. 5, amostra indeformada (Fagundes, 2014)

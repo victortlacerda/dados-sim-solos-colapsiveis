@@ -1,0 +1,172 @@
+fonte;local;uf;cenario_proximo;amostra;prof_m;e0;w_pct;Sr_pct;gd_kNm3;Gs;LL;IP;finos_pct;ensaio;sig_i_kPa;CP_pct;medida;derivado;confianca;obs
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo A;1,0;0,88;9,2;28,0;14,03;2,68;24,7;10,1;35,0;simples;200;8,28;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo A;2,0;0,92;10,6;30,9;13,73;2,7;24,6;10,3;37,0;simples;200;9,74;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo A;3,0;0,77;10,5;37,1;15,11;2,72;24,2;9,7;40,0;simples;200;5,36;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo A;4,0;0,81;12,2;40,9;14,71;2,71;24,3;10,3;39,0;simples;200;5,68;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo B;1,0;0,92;8,2;24,4;13,93;2,72;24,5;8,7;38,0;simples;200;8,99;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo B;2,0;0,91;10,2;30,3;13,83;2,71;24,8;9,4;36,0;simples;200;9,54;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo B;3,0;0,85;11,6;37,2;14,42;2,72;24,3;9,1;40,0;simples;200;4,52;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+RL2004;Ilha Solteira;SP;areia_argilosa_porosa;solo B;4,0;0,85;10,7;34,3;14,42;2,72;24,2;9,4;43,0;simples;200;5,94;I = ΔH/H antes da inundação (≈ i de Vargas);"gd = ρd·9,81; finos = argila+silte";alta;"índices da Tab.1; w e ei do corpo de prova na Tab.4 diferem um pouco"
+UFRB2020;Cruz das Almas;BA;areia_argilosa_porosa;CAZ intermediária;0,925;0,6;4,41;18,65;15,49;2,52;24,0;6,0;40,0;simples;200;9,1;"PC (Δe; base 1+ei ou 1+e0 não confirmada)";"prof = meio do intervalo; Gs = γs/9,81; finos do horizonte mais próximo";media;granulometria por horizonte, não por amostra
+UFRB2020;Cruz das Almas;BA;areia_argilosa_porosa;CAZ abaixo;1,55;0,77;9,58;32,61;14,53;2,622;33,0;9,0;59,0;simples;200;7,7;"PC (Δe; base 1+ei ou 1+e0 não confirmada)";"prof = meio do intervalo; Gs = γs/9,81; finos do horizonte mais próximo";media;granulometria por horizonte, não por amostra
+UFRB2020;Morro do Chapéu;BA;areia_argilosa_porosa;CHAPADA intermediária;0,915;0,78;2,23;7,2;13,89;2,518;26,0;7,0;50,0;simples;200;8,8;"PC (Δe; base 1+ei ou 1+e0 não confirmada)";"prof = meio do intervalo; Gs = γs/9,81; finos do horizonte mais próximo";media;granulometria por horizonte, não por amostra
+UFRB2020;Morro do Chapéu;BA;areia_argilosa_porosa;CHAPADA abaixo;1,575;1,01;5,06;12,72;12,37;2,531;27,0;8,0;56,0;simples;200;17,3;"PC (Δe; base 1+ei ou 1+e0 não confirmada)";"prof = meio do intervalo; Gs = γs/9,81; finos do horizonte mais próximo";media;granulometria por horizonte, não por amostra
+BOS2017;Palmas;TO;areia_argilosa_porosa;amostra 1;1,0;0,911;6,9;20,04;13,58;2,572;24,95;9,71;21,5;simples;200;5,43;CP Jennings & Knight (1975);gd = ρd·9,81;media;Gs da Tab.4 difere do texto (2,646/2,675)
+BOS2017;Palmas;TO;areia_argilosa_porosa;amostra 2;1,0;0,979;8,0;21,86;13,26;2,625;23,36;9,26;31,4;simples;200;5,45;CP Jennings & Knight (1975);gd = ρd·9,81;media;Gs da Tab.4 difere do texto (2,646/2,675)
+PAD2014;Londrina (CEEG/UEL);PR;argila_porosa;simples 25;;1,95;35,89;55,27;10,01;3,05;56,5;14,3;88,0;simples;25;1,8;CP (mesmo valor nas três classificações);"Gs, LL, IP e finos do poço 9 (Tab. 4.1, outra fonte); gd = ρd·9,81";media;profundidade não informada por corpo de prova (camada superficial < 7 m)
+PAD2014;Londrina (CEEG/UEL);PR;argila_porosa;simples 50;;2,13;31,0;43,75;9,42;3,05;56,5;14,3;88,0;simples;50;6,7;CP (mesmo valor nas três classificações);"Gs, LL, IP e finos do poço 9 (Tab. 4.1, outra fonte); gd = ρd·9,81";media;profundidade não informada por corpo de prova (camada superficial < 7 m)
+PAD2014;Londrina (CEEG/UEL);PR;argila_porosa;simples 100;;1,99;31,4;47,34;9,81;3,05;56,5;14,3;88,0;simples;100;4,0;CP (mesmo valor nas três classificações);"Gs, LL, IP e finos do poço 9 (Tab. 4.1, outra fonte); gd = ρd·9,81";media;profundidade não informada por corpo de prova (camada superficial < 7 m)
+SIL2006;Brasília (argila porosa);DF;argila_porosa;simples água;;1,57;25,59;43,58;;2,67;39,0;8,0;44,6;simples;50;4,07;i de Vargas;finos = silte+argila com defloculante;alta;
+SIL2006;Brasília (argila porosa);DF;argila_porosa;duplo água;;1,61;22,93;37,91;;2,67;39,0;8,0;44,6;duplo;50;3,83;Δe = 0,10 em 50 kPa (Tab. 4.10);CP = Δe/(1+e0) calculado por mim;media;
+PIR2017;Uberlândia;MG;argila_porosa;P1;1,0;2,97;25,43;33,0;9,42;3,814;;;;simples;200;9,7;i de Vargas (média de duplicata);gd = ρd·9,81;baixa;"ρs = 3,814 g/cm³ é muito alto (possível erro na fonte); e0, w e Sr são coerentes com ele"
+OG2025;Uberlândia (CEMSF-UFU);MG;areia_argilosa_porosa;1 m;1,0;0,94;9,0;;;;;;;duplo;200;11,0;CP Jennings & Knight, curvas com w = 9% e 16%;;baixa;"SC-SM; 'CP = 11' sem decimais; não fica claro se a curva de 16% é a inundada"
+BR2013;não identificado (UTFPR);PR;argila_porosa;G1;;0,95;16,3;;;;36,1;17,1;55,0;simples;50;0,52;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G1;;0,93;16,3;;;;36,1;17,1;55,0;simples;100;0,63;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G1;;0,9;16,3;;;;36,1;17,1;55,0;simples;200;0,33;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G2;;1,05;25,3;;;;43,6;16,6;62,0;simples;50;0,0;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G2;;1,11;25,3;;;;43,6;16,6;62,0;simples;100;0,14;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G2;;1,23;25,3;;;;43,6;16,6;62,0;simples;200;0,35;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G3;;0,71;21,6;;;;41,2;16,7;56,0;simples;50;0,16;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G3;;0,78;21,6;;;;41,2;16,7;56,0;simples;100;0,24;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G3;;0,82;21,6;;;;41,2;16,7;56,0;simples;200;0,05;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G4;;1,43;24,9;;;;69,8;41,4;67,0;simples;50;5,71;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G4;;1,43;24,9;;;;69,8;41,4;67,0;simples;100;4,77;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;G4;;1,43;24,9;;;;69,8;41,4;67,0;simples;200;5,58;PC;;baixa;Tab. 8: cabeçalho com 3 poços e 4 grupos de colunas
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB4;;;14,0;;;;57,0;37,0;55,0;simples;50;1,44;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB4;;;14,0;;;;57,0;37,0;55,0;simples;100;0,75;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB4;;;14,0;;;;57,0;37,0;55,0;simples;200;15,99;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB5;;;6,6;;;;57,0;37,0;48,5;simples;50;0,02;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB5;;;6,6;;;;57,0;37,0;48,5;simples;100;2,24;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB5;;;6,6;;;;57,0;37,0;48,5;simples;200;15,56;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB6;;;1,3;;;;57,0;27,0;56,5;simples;50;1,62;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB6;;;1,3;;;;57,0;27,0;56,5;simples;100;3,77;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB6;;;1,3;;;;57,0;27,0;56,5;simples;200;5,01;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB7;;;1,3;;;;53,0;22,0;51,5;simples;50;0,04;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB7;;;1,3;;;;53,0;22,0;51,5;simples;100;0,94;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+BR2013;não identificado (UTFPR);PR;argila_porosa;PB7;;;1,3;;;;53,0;22,0;51,5;simples;200;10,42;PC;;baixa;"Tab. 9: e0 sem atribuição clara; w = 1,3% parece seco ao ar"
+SEH2022;litoral de SC;SC;compacto;área 01;;0,64;15,5;64,0;;2,701;21,0;0,0;24,75;compressão unidimensional;25;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 01;;0,64;15,5;64,0;;2,701;21,0;0,0;24,75;compressão unidimensional;50;0,12;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 01;;0,64;15,5;64,0;;2,701;21,0;0,0;24,75;compressão unidimensional;100;0,01;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 01;;0,64;15,5;64,0;;2,701;21,0;0,0;24,75;compressão unidimensional;150;0,15;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 01 seca;;0,64;10,62;44,8;;2,701;21,0;0,0;24,75;compressão unidimensional;25;4,81;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 01 seca;;0,64;10,62;44,8;;2,701;21,0;0,0;24,75;compressão unidimensional;50;0,25;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 01 seca;;0,64;10,62;44,8;;2,701;21,0;0,0;24,75;compressão unidimensional;100;2,65;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 01 seca;;0,64;10,62;44,8;;2,701;21,0;0,0;24,75;compressão unidimensional;150;0,96;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC (Balneário Camboriú);SC;compacto;área 02;;0,83;14,9;47,0;;2,65;19,0;2,0;21,12;compressão unidimensional;25;0,35;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC (Balneário Camboriú);SC;compacto;área 02;;0,83;14,9;47,0;;2,65;19,0;2,0;21,12;compressão unidimensional;50;1,12;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC (Balneário Camboriú);SC;compacto;área 02;;0,83;14,9;47,0;;2,65;19,0;2,0;21,12;compressão unidimensional;100;1,23;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC (Balneário Camboriú);SC;compacto;área 02;;0,83;14,9;47,0;;2,65;19,0;2,0;21,12;compressão unidimensional;150;0,96;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 02 seca;;0,83;10,06;32,13;;2,65;19,0;2,0;21,12;compressão unidimensional;50;1,27;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 02 seca;;0,83;10,06;32,13;;2,65;19,0;2,0;21,12;compressão unidimensional;100;0,04;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 02 seca;;0,83;10,06;32,13;;2,65;19,0;2,0;21,12;compressão unidimensional;150;0,01;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 03;;0,72;17,6;64,0;;2,671;24,0;4,0;24,04;compressão unidimensional;25;0,08;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 03;;0,72;17,6;64,0;;2,671;24,0;4,0;24,04;compressão unidimensional;50;0,08;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 03;;0,72;17,6;64,0;;2,671;24,0;4,0;24,04;compressão unidimensional;100;0,04;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 03;;0,72;17,6;64,0;;2,671;24,0;4,0;24,04;compressão unidimensional;150;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 03 seca;;0,72;8,46;31,39;;2,671;24,0;4,0;24,04;compressão unidimensional;25;2,81;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 03 seca;;0,72;8,46;31,39;;2,671;24,0;4,0;24,04;compressão unidimensional;50;3,0;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 03 seca;;0,72;8,46;31,39;;2,671;24,0;4,0;24,04;compressão unidimensional;100;0,03;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 03 seca;;0,72;8,46;31,39;;2,671;24,0;4,0;24,04;compressão unidimensional;150;8,27;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 04;;0,57;13,1;60,0;;2,661;19,0;4,0;13,65;compressão unidimensional;25;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 04;;0,57;13,1;60,0;;2,661;19,0;4,0;13,65;compressão unidimensional;50;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 04;;0,57;13,1;60,0;;2,661;19,0;4,0;13,65;compressão unidimensional;100;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 04;;0,57;13,1;60,0;;2,661;19,0;4,0;13,65;compressão unidimensional;150;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 04 seca;;0,57;9,52;44,43;;2,661;19,0;4,0;13,65;compressão unidimensional;25;0,5;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 04 seca;;0,57;9,52;44,43;;2,661;19,0;4,0;13,65;compressão unidimensional;50;0,04;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 04 seca;;0,57;9,52;44,43;;2,661;19,0;4,0;13,65;compressão unidimensional;100;0,13;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 04 seca;;0,57;9,52;44,43;;2,661;19,0;4,0;13,65;compressão unidimensional;150;0,27;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 05;;0,48;10,5;57,0;;2,62;;0,0;1,14;compressão unidimensional;25;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 05;;0,48;10,5;57,0;;2,62;;0,0;1,14;compressão unidimensional;50;0,04;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 05;;0,48;10,5;57,0;;2,62;;0,0;1,14;compressão unidimensional;100;0,01;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 05;;0,48;10,5;57,0;;2,62;;0,0;1,14;compressão unidimensional;150;0,23;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 05 seca;;0,48;8,16;44,56;;2,62;;0,0;1,14;compressão unidimensional;25;0,42;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 05 seca;;0,48;8,16;44,56;;2,62;;0,0;1,14;compressão unidimensional;50;0,96;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 05 seca;;0,48;8,16;44,56;;2,62;;0,0;1,14;compressão unidimensional;100;0,53;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 05 seca;;0,48;8,16;44,56;;2,62;;0,0;1,14;compressão unidimensional;150;0,46;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 06;;0,46;6,6;37,0;;2,64;;0,0;3,34;compressão unidimensional;25;0,58;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 06;;0,46;6,6;37,0;;2,64;;0,0;3,34;compressão unidimensional;50;0,69;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 06;;0,46;6,6;37,0;;2,64;;0,0;3,34;compressão unidimensional;100;0,01;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 06;;0,46;6,6;37,0;;2,64;;0,0;3,34;compressão unidimensional;150;0,27;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 06 seca;;0,46;1,32;7,6;;2,64;;0,0;3,34;compressão unidimensional;25;1,0;CP (J&K);w = Sr·e/Gs calculado por mim;baixa;"Sr reduzido em laboratório; Sr 7,6% e 76% destoam (área 06)"
+SEH2022;litoral de SC;SC;compacto;área 06 seca;;0,46;3,36;19,28;;2,64;;0,0;3,34;compressão unidimensional;50;1,19;CP (J&K);w = Sr·e/Gs calculado por mim;baixa;"Sr reduzido em laboratório; Sr 7,6% e 76% destoam (área 06)"
+SEH2022;litoral de SC;SC;compacto;área 06 seca;;0,46;3,36;19,28;;2,64;;0,0;3,34;compressão unidimensional;100;1,27;CP (J&K);w = Sr·e/Gs calculado por mim;baixa;"Sr reduzido em laboratório; Sr 7,6% e 76% destoam (área 06)"
+SEH2022;litoral de SC;SC;compacto;área 06 seca;;0,46;13,24;76,0;;2,64;;0,0;3,34;compressão unidimensional;150;0,88;CP (J&K);w = Sr·e/Gs calculado por mim;baixa;"Sr reduzido em laboratório; Sr 7,6% e 76% destoam (área 06)"
+SEH2022;litoral de SC;SC;compacto;área 07;;0,43;10,3;62,0;;2,62;;0,0;4,81;compressão unidimensional;25;0,27;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 07;;0,43;10,3;62,0;;2,62;;0,0;4,81;compressão unidimensional;50;0,23;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 07;;0,43;10,3;62,0;;2,62;;0,0;4,81;compressão unidimensional;100;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 07;;0,43;10,3;62,0;;2,62;;0,0;4,81;compressão unidimensional;150;0,12;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 07 seca;;0,43;6,86;41,81;;2,62;;0,0;4,81;compressão unidimensional;25;1,19;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 07 seca;;0,43;5,45;33,23;;2,62;;0,0;4,81;compressão unidimensional;50;0,73;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 07 seca;;0,43;5,45;33,23;;2,62;;0,0;4,81;compressão unidimensional;100;0,0;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 07 seca;;0,43;5,45;33,23;;2,62;;0,0;4,81;compressão unidimensional;150;0,19;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 08;;0,52;10,5;53,0;;2,65;;0,0;15,43;compressão unidimensional;25;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 08;;0,52;10,5;53,0;;2,65;;0,0;15,43;compressão unidimensional;50;0,08;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 08;;0,52;10,5;53,0;;2,65;;0,0;15,43;compressão unidimensional;100;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 08;;0,52;10,5;53,0;;2,65;;0,0;15,43;compressão unidimensional;150;0,0;CP (J&K);"Gs = γs/9,81; finos = silte+argila";alta;"Sr natural; LL vazio = NL"
+SEH2022;litoral de SC;SC;compacto;área 08 seca;;0,52;9,22;47,0;;2,65;;0,0;15,43;compressão unidimensional;25;0,15;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 08 seca;;0,52;9,22;47,0;;2,65;;0,0;15,43;compressão unidimensional;50;0,23;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 08 seca;;0,52;9,22;47,0;;2,65;;0,0;15,43;compressão unidimensional;100;0,25;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+SEH2022;litoral de SC;SC;compacto;área 08 seca;;0,52;9,22;47,0;;2,65;;0,0;15,43;compressão unidimensional;150;0,19;CP (J&K);w = Sr·e/Gs calculado por mim;media;Sr reduzido em laboratório
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;10;-1,67;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;20;-0,18;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;40;1,67;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;80;3,51;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;160;5,36;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;320;6,61;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;640;9,83;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;duplo;1240;13,82;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;10;-2,53;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;20;-2,08;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;40;-1,21;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;80;2,08;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;160;7,05;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;320;11,65;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;640;15,5;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;duplo;1240;17,66;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;10;-0,22;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;20;-0,01;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;40;0,34;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;80;1,42;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;160;3,25;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;320;6,09;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;640;8,63;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;duplo;1240;9,96;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;10;-0,17;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;20;0,31;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;40;1,37;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;80;4,13;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;160;7,92;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;320;12,01;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;640;15,74;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;duplo;1240;17,44;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;10;-4,26;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;20;-3,8;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;40;-1,34;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;80;3,95;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;160;3,98;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;320;5,04;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;640;7,78;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);SP-01;;;;;;;;;;simples;1240;5,71;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;simples;20;-0,74;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;simples;40;-0,54;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;simples;80;6,47;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;simples;320;13,66;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;simples;640;16,84;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-01;;;;;;;;;;simples;1240;10,38;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;10;1,32;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;20;0,95;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;40;2,73;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;80;1,93;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;160;5,56;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;320;4,62;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;640;8,97;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-02;;;;;;;;;;simples;1240;9,24;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;10;0,36;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;20;0,54;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;40;1,35;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;80;5,86;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;160;9,42;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;320;12,32;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;640;16,24;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+PET;Petrolina;PE;semiarido (não modelado);AM-05;;;;;;;;;;simples;1240;17,41;CP (negativo = expansão);;media;"rótulos EED/EES inferidos pela estrutura da tabela; sem índices por amostra"
+FAL2026;Cruz Alta;RS;argila_porosa;BS_N;;1,41;31,8;63,0;11,38;;;;;simples;800;15,0;εa na inundação;'pouco acima de 15%' registrado como 15,0;baixa;"ML laterítico; sucção inicial 0,02 MPa"

@@ -1,0 +1,36 @@
+
+=== 04/12/2026 10:16 | 5000 amostras | semente 2026 | 11.1 s
+ensaios simples: 14241 | estágios: 225578
+amostras por cenário: areia_argilosa_porosa 1523, argila_porosa 1481, silte_residual 1273, compacto 723
+classe Jennings & Knight verdadeira (CP a 200 kPa):
+  sem problema             1302 (26.0%)
+  problema moderado        2587 (51.7%)
+  problemático              867 (17.3%)
+  problema severo           239 (4.8%)
+  problema muito severo       5 (0.1%)
+colapsível por Vargas na tensão de projeto (verdade): 23.8%
+acerto da classe J&K: simples 87.9% | duplo 82.2%
+
+=== 04/12/2026 11:24 | 5000 amostras | semente 2026 | 10.0 s
+ensaios simples: 14226 | estágios: 225491
+amostras por cenário: areia_argilosa_porosa 1244, argila_porosa 1243, silte_residual 1037, semiarido_arenoso 753, compacto 723
+classe Jennings & Knight verdadeira (CP a 200 kPa):
+  sem problema              737 (14.7%)
+  problema moderado        1660 (33.2%)
+  problemático             1346 (26.9%)
+  problema severo          1060 (21.2%)
+  problema muito severo     197 (3.9%)
+colapsível por Vargas na tensão de projeto (verdade): 48.6%
+acerto da classe J&K: simples 86.9% | duplo 80.9%
+
+=== 04/12/2026 11:25 | 5000 amostras | semente 2026 | 9.4 s
+ensaios simples: 14227 | estágios: 225500
+amostras por cenário: areia_argilosa_porosa 1244, argila_porosa 1243, silte_residual 1037, semiarido_arenoso 753, compacto 723
+classe Jennings & Knight verdadeira (CP a 200 kPa):
+  sem problema              737 (14.7%)
+  problema moderado        1659 (33.2%)
+  problemático             1344 (26.9%)
+  problema severo          1061 (21.2%)
+  problema muito severo     199 (4.0%)
+colapsível por Vargas na tensão de projeto (verdade): 48.6%
+acerto da classe J&K: simples 86.9% | duplo 80.8%
